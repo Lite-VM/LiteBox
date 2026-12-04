@@ -1,7 +1,7 @@
 # LiteBox
 ### Alpine Linux一键安装Reality/Hysteria2
 
-测试版本 Alpine Linux 3.20
+测试版本 Alpine Linux 3.2x
 
 一键运行脚本
 ```
